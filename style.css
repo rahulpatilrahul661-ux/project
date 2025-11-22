@@ -1,0 +1,15 @@
+*{
+    background: fixed;
+    background-image: url("image/bg1.png");
+
+}
+.inline{
+    display: inline;
+    text-align: center;
+    background-color:blue;
+    font-size: large;
+    border: 2px solid black;
+}
+h1{
+
+}
